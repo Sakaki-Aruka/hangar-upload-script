@@ -1,0 +1,28 @@
+{
+  "version": "{VERSION}",
+  "pluginDependencies": {
+    "PAPER": [
+      {
+        "name": "{PLUGIN_DEPENDENCY_NAME}",
+        "required": true,
+        "externalUrl": "{PLUGIN_DEPENDENCY_URL}"
+      }
+    ]
+  },
+  "platformDependencies": {
+    "PAPER": ["1.21.4", "1.21.5", "1.21.6", "1.21.7", "1.21.8", "1.21.9", "1.21.10"]
+  },
+  "description": "{DESCRIPTION}",
+  "files": [
+    {
+      "platforms": ["PAPER"],
+      "fileInfo": {
+        "name": "{FILE_NAME}",
+        "sizeBytes": {FILE_SIZE},
+        "sha256Hash": "{FILE_SHA256_SUM}"
+      },
+      "externalUrl": null
+    }
+  ],
+  "channel": "{CHANNEL_NAME}"
+}
